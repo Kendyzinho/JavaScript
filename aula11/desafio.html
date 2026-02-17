@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+</head>
+<body>
+    <h1>Verificador de Pais</h1>
+    Pais <input type="text" id="txtp">
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res">
+
+    </div>
+    <script>
+        function verificar(){
+            var txtpais = window.document.getElementById('txtp')
+            var pais = txtp.value
+            var res= window.document.getElementById('res')
+            res.innerHTML=`O seu pais é ${pais}`
+            if(pais != 'Brasil'){
+                res.innerHTML+='<br>Voce é extrangeiro'
+            }else{
+                res.innerHTML+='<br>Voce é Brasileiro. SAMBA'
+            }
+        }
+    </script>
+</body>
+</html>
